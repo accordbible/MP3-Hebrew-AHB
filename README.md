@@ -1,10 +1,10 @@
-# MP3-Hebrew-BHSA
+# MP3-Hebrew-AHB
 
-Verse-by-verse Bible audio dataset in MP3 format — Hebrew word-level and lexeme-level audio for the Hebrew Old Testament (**BHSA**).
+Verse-by-verse Bible audio dataset in MP3 format — Hebrew word-level and lexeme-level audio for the Hebrew Old Testament (**AHB**).
 
 ## Dataset Overview
 
-- **Text:** Hebrew Old Testament (BHSA; books 1–39 of the accordbible numbering)
+- **Text:** Hebrew Old Testament (AHB; books 1–39 of the accordbible numbering)
 - **Language / Voice:** Hebrew (`he-IL-AvriNeural`)
 - **Coverage:** 39 books, 929 chapters, 23,144 verses
 - **Audio:** 846,714 MP3 files: 420,133 word audio files plus 426,581 lexeme audio files (`lex_` prefixed), one per word position — every word of the Hebrew Bible in running order, with the lexeme (dictionary headword) form alongside it
@@ -15,15 +15,15 @@ Verse-by-verse Bible audio dataset in MP3 format — Hebrew word-level and lexem
 Extracting all `.zip` archives into a single directory produces one folder per chapter, one word MP3 per word position, and one lexeme MP3 per word position:
 
 ```text
-<book>_<chapter>/BHSA_<book>_<chapter>_<verse>_<word_id>.mp3
-<book>_<chapter>/lex_BHSA_<book>_<chapter>_<verse>_<word_id>.mp3
+<book>_<chapter>/AHB_<book>_<chapter>_<verse>_<word_id>.mp3
+<book>_<chapter>/lex_AHB_<book>_<chapter>_<verse>_<word_id>.mp3
 ```
 
 For example, the first words of Genesis 1 are stored at:
 
 ```text
-1_1/BHSA_1_1_1_1.mp3
-1_1/lex_BHSA_1_1_1_1.mp3
+1_1/AHB_1_1_1_1.mp3
+1_1/lex_AHB_1_1_1_1.mp3
 ```
 
 Zip filenames pair the book numbers with the book names, followed by the chapter range when a book is split, e.g. `19_Psalms_1-27.zip`, `39_Malachi.zip`.
@@ -39,4 +39,4 @@ This audio dataset was synthetically generated using AI text-to-speech rather th
 
 ## License
 
-<a href="https://github.com/accordbible/MP3-Hebrew-BHSA">MP3-Hebrew-BHSA</a> © 2026 by <a href="https://github.com/accordbible">AccordBible</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+<a href="https://github.com/accordbible/MP3-Hebrew-AHB">MP3-Hebrew-AHB</a> © 2026 by <a href="https://github.com/accordbible">AccordBible</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
